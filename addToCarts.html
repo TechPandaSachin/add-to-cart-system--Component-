@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add To Carts</title>
+    <link rel="stylesheet" href="carts.css">
+    <link rel="stylesheet" href="addToCarts.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="navbar-container">
+      <div class="navbar">
+        <ul>
+          <li><a href="./carts.html">Carts</a></li>
+          <li><a href="./addToCarts.html">Add Carts</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="main-container-add-tocart">
+
+      <div class="add-to-cart-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Name</th>
+              <th>Price</th>
+              <th>Quantity</th>
+              <th>Total</th>
+              <th>Handle</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="coupon-update-card-box">
+      <div class="coupon-box">
+        <span class="c-box"><input type="text" placeholder="Coupon Code"></span>
+        <span class="c-box"><button>APPLY COUPON</button></span>
+      </div>
+      <div class="update-card-box">
+        <span class="u-box"><button>APPLY COUPON</button></span>
+      </div>
+    </div>
+    <div class="grand-container">
+      <div class="grand-main">
+        <div class="cart-total"><h3>CART TOTAL</h3></div>
+        <div class="grand-price">
+          <div class="grand-heading"><h1>Grand Total :</h1></div>
+          <div class="grand-para" id="grand-amount"><p id="grand-text"></p></div>
+        </div>
+           <div class="cart-proceed-btn"><button>PROCEED TO CHECK</button></div>
+      </div>
+    </div>
+    <script src="/app.js"></script>
+    <script>
+      getData();
+    </script>
+  </body>
+</html>
